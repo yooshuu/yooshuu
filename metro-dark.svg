@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 835" role="img" aria-label="yooshuu tech stack metro map" font-family="-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+<rect x=".5" y=".5" width="999" height="834" rx="16" fill="#0D1117" stroke="#30363D"/>
+<text x="40" y="56" font-size="28" font-weight="700" fill="#F0F3F6" text-anchor="start">yooshuu Metro Map</text>
+<text x="40" y="84" font-size="15" font-weight="400" fill="#9AA5B1" text-anchor="start">Big Data Software · Year 1 now open, Year 2 extension planned</text>
+<circle cx="530" cy="50" r="11" fill="#2F6FED" stroke="#151B23" stroke-width="2"/>
+<text x="530" y="54.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="546" y="55" font-size="14" font-weight="400" fill="#F0F3F6" text-anchor="start">Backend</text>
+<circle cx="625" cy="50" r="11" fill="#12A150" stroke="#151B23" stroke-width="2"/>
+<text x="625" y="54.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="641" y="55" font-size="14" font-weight="400" fill="#F0F3F6" text-anchor="start">Data</text>
+<circle cx="720" cy="50" r="11" fill="#F07A13" stroke="#151B23" stroke-width="2"/>
+<text x="720" y="54.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="736" y="55" font-size="14" font-weight="400" fill="#F0F3F6" text-anchor="start">Infra</text>
+<circle cx="815" cy="50" r="11" fill="#8B5CF6" stroke="#151B23" stroke-width="2"/>
+<text x="815" y="54.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="831" y="55" font-size="14" font-weight="400" fill="#F0F3F6" text-anchor="start">Frontend</text>
+<circle cx="910" cy="50" r="11" fill="#E5488A" stroke="#151B23" stroke-width="2"/>
+<text x="910" y="54.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="926" y="55" font-size="14" font-weight="400" fill="#F0F3F6" text-anchor="start">AI</text>
+<clipPath id="map"><rect x="40" y="108" width="920" height="492" rx="14"/></clipPath>
+<g clip-path="url(#map)"><rect x="40" y="108" width="920" height="492" fill="#151B23"/><path d="M20,480 C170,440 250,490 380,497 S620,500 730,425 S800,235 990,235" fill="none" stroke="#1B2A3B" stroke-width="40"/></g>
+<path d="M870,300 L908.0,300.0 Q922,300 922.0,314.0 L922,505" fill="none" stroke="#9AA5B1" stroke-width="9"/><path d="M870,300 L908.0,300.0 Q922,300 922.0,314.0 L922,505" fill="none" stroke="#151B23" stroke-width="5"/>
+<circle cx="922" cy="505" r="7" fill="#151B23" stroke="#9AA5B1" stroke-width="2.5"/>
+<text x="922" y="534" font-size="14" font-weight="600" fill="#9AA5B1" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Year 2</text>
+<rect x="907" y="381" width="30" height="28" rx="14" fill="#0D1117" stroke="#F0F3F6" stroke-width="4" stroke-dasharray="5 3"/>
+<circle cx="922" cy="395" r="6" fill="#F0F3F6"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<rect x="891" y="419" width="62" height="26" rx="6" fill="#0D1117" stroke="#F0F3F6" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="922" y="437" font-size="13" font-weight="700" fill="#F0F3F6" text-anchor="middle">SECRET</text>
+<path d="M90,300 L870,300" fill="none" stroke="#151B23" stroke-width="13"/>
+<path d="M90,300 L870,300" fill="none" stroke="#2F6FED" stroke-width="9"/>
+<path d="M90,300 L180.1,390.1 Q190,400 204.0,400.0 L366.0,400.0 Q380,400 389.9,390.1 L600.1,179.9 Q610,170 624.0,170.0 L936,170" fill="none" stroke="#151B23" stroke-width="13"/>
+<path d="M90,300 L180.1,390.1 Q190,400 204.0,400.0 L366.0,400.0 Q380,400 389.9,390.1 L600.1,179.9 Q610,170 624.0,170.0 L936,170" fill="none" stroke="#12A150" stroke-width="9"/>
+<path d="M90,300 L90.0,486.0 Q90,500 99.9,509.9 L120.1,530.1 Q130,540 144.0,540.0 L828.0,540.0 Q842,540 851.9,530.1 L872.1,509.9 Q882,500 882.0,486.0 L882,300" fill="none" stroke="#151B23" stroke-width="13"/>
+<path d="M90,300 L90.0,486.0 Q90,500 99.9,509.9 L120.1,530.1 Q130,540 144.0,540.0 L828.0,540.0 Q842,540 851.9,530.1 L872.1,509.9 Q882,500 882.0,486.0 L882,300" fill="none" stroke="#F07A13" stroke-width="9"/>
+<path d="M66,170 L456.0,170.0 Q470,170 479.9,179.9 L670.1,370.1 Q680,380 694.0,380.0 L776.0,380.0 Q790,380 799.9,370.1 L870,300" fill="none" stroke="#151B23" stroke-width="13"/>
+<path d="M66,170 L456.0,170.0 Q470,170 479.9,179.9 L670.1,370.1 Q680,380 694.0,380.0 L776.0,380.0 Q790,380 799.9,370.1 L870,300" fill="none" stroke="#8B5CF6" stroke-width="9"/>
+<path d="M400,455 L814.0,455.0 Q828,455 837.9,445.1 L848.1,434.9 Q858,425 858.0,411.0 L858,300" fill="none" stroke="#151B23" stroke-width="13"/>
+<path d="M400,455 L814.0,455.0 Q828,455 837.9,445.1 L848.1,434.9 Q858,425 858.0,411.0 L858,300" fill="none" stroke="#E5488A" stroke-width="9"/>
+<g><rect x="-16" y="-7.5" width="32" height="15" rx="6" fill="#2F6FED" stroke="#0D1117" stroke-width="2.5"/><path d="M-9.5,0H9.5" stroke="#FFF" stroke-width="4.5" stroke-dasharray="5 2"/><animateMotion dur="22s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;.5;1" keyPoints="0;1;0" path="M90,300 L870,300"/></g>
+<g><rect x="-16" y="-7.5" width="32" height="15" rx="6" fill="#12A150" stroke="#0D1117" stroke-width="2.5"/><path d="M-9.5,0H9.5" stroke="#FFF" stroke-width="4.5" stroke-dasharray="5 2"/><animateMotion dur="25s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;.5;1" keyPoints="0;1;0" path="M90,300 L180.1,390.1 Q190,400 204.0,400.0 L366.0,400.0 Q380,400 389.9,390.1 L600.1,179.9 Q610,170 624.0,170.0 L936,170"/></g>
+<g><rect x="-16" y="-7.5" width="32" height="15" rx="6" fill="#F07A13" stroke="#0D1117" stroke-width="2.5"/><path d="M-9.5,0H9.5" stroke="#FFF" stroke-width="4.5" stroke-dasharray="5 2"/><animateMotion dur="28s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;.5;1" keyPoints="0;1;0" path="M90,300 L90.0,486.0 Q90,500 99.9,509.9 L120.1,530.1 Q130,540 144.0,540.0 L828.0,540.0 Q842,540 851.9,530.1 L872.1,509.9 Q882,500 882.0,486.0 L882,300"/></g>
+<g><rect x="-16" y="-7.5" width="32" height="15" rx="6" fill="#8B5CF6" stroke="#0D1117" stroke-width="2.5"/><path d="M-9.5,0H9.5" stroke="#FFF" stroke-width="4.5" stroke-dasharray="5 2"/><animateMotion dur="31s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;.5;1" keyPoints="0;1;0" path="M66,170 L456.0,170.0 Q470,170 479.9,179.9 L670.1,370.1 Q680,380 694.0,380.0 L776.0,380.0 Q790,380 799.9,370.1 L870,300"/></g>
+<g><rect x="-16" y="-7.5" width="32" height="15" rx="6" fill="#E5488A" stroke="#0D1117" stroke-width="2.5"/><path d="M-9.5,0H9.5" stroke="#FFF" stroke-width="4.5" stroke-dasharray="5 2"/><animateMotion dur="34s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;.5;1" keyPoints="0;1;0" path="M400,455 L814.0,455.0 Q828,455 837.9,445.1 L848.1,434.9 Q858,425 858.0,411.0 L858,300"/></g>
+<circle cx="138" cy="300" r="11" fill="#2F6FED" stroke="#151B23" stroke-width="2"/>
+<text x="138" y="304.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="936" cy="170" r="11" fill="#12A150" stroke="#151B23" stroke-width="2"/>
+<text x="936" y="174.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="90" cy="420" r="11" fill="#F07A13" stroke="#151B23" stroke-width="2"/>
+<text x="90" y="424.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="66" cy="170" r="11" fill="#8B5CF6" stroke="#151B23" stroke-width="2"/>
+<text x="66" y="174.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="400" cy="455" r="11" fill="#E5488A" stroke="#151B23" stroke-width="2"/>
+<text x="400" y="459.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="178" cy="300" r="8.5" fill="#0D1117" stroke="#2F6FED" stroke-width="4"/>
+<text x="178" y="329" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">C</text>
+<circle cx="238" cy="300" r="8.5" fill="#0D1117" stroke="#2F6FED" stroke-width="4"/>
+<text x="238" y="329" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Java</text>
+<circle cx="318" cy="300" r="8.5" fill="#0D1117" stroke="#2F6FED" stroke-width="4"/>
+<text x="318" y="329" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Spring Boot</text>
+<circle cx="404" cy="300" r="8.5" fill="#0D1117" stroke="#2F6FED" stroke-width="4"/>
+<text x="404" y="329" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">MyBatis</text>
+<circle cx="735" cy="300" r="8.5" fill="#0D1117" stroke="#2F6FED" stroke-width="4"/>
+<text x="735" y="329" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">WebSocket</text>
+<circle cx="220" cy="400" r="8.5" fill="#0D1117" stroke="#12A150" stroke-width="4"/>
+<text x="220" y="429" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">SQL</text>
+<circle cx="330" cy="400" r="8.5" fill="#0D1117" stroke="#12A150" stroke-width="4"/>
+<text x="330" y="429" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Oracle</text>
+<circle cx="660" cy="170" r="8.5" fill="#0D1117" stroke="#12A150" stroke-width="4"/>
+<text x="660" y="199" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Hadoop</text>
+<circle cx="735" cy="170" r="8.5" fill="#0D1117" stroke="#12A150" stroke-width="4"/>
+<text x="735" y="199" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Scala</text>
+<circle cx="810" cy="170" r="8.5" fill="#0D1117" stroke="#12A150" stroke-width="4"/>
+<text x="810" y="199" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Spark</text>
+<circle cx="885" cy="170" r="8.5" fill="#0D1117" stroke="#12A150" stroke-width="4"/>
+<text x="885" y="199" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">MongoDB</text>
+<circle cx="300" cy="540" r="8.5" fill="#0D1117" stroke="#F07A13" stroke-width="4"/>
+<text x="300" y="569" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Linux</text>
+<circle cx="560" cy="540" r="8.5" fill="#0D1117" stroke="#F07A13" stroke-width="4"/>
+<text x="560" y="569" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Git</text>
+<circle cx="125" cy="170" r="8.5" fill="#0D1117" stroke="#8B5CF6" stroke-width="4"/>
+<text x="125" y="199" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">HTML/CSS</text>
+<circle cx="230" cy="170" r="8.5" fill="#0D1117" stroke="#8B5CF6" stroke-width="4"/>
+<text x="230" y="199" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">JavaScript</text>
+<circle cx="325" cy="170" r="8.5" fill="#0D1117" stroke="#8B5CF6" stroke-width="4"/>
+<text x="325" y="199" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">JSP</text>
+<circle cx="410" cy="170" r="8.5" fill="#0D1117" stroke="#8B5CF6" stroke-width="4"/>
+<text x="410" y="199" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Vue.js</text>
+<circle cx="700" cy="380" r="8.5" fill="#0D1117" stroke="#8B5CF6" stroke-width="4"/>
+<text x="700" y="409" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Flutter</text>
+<circle cx="773" cy="380" r="8.5" fill="#0D1117" stroke="#8B5CF6" stroke-width="4"/>
+<text x="773" y="409" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Android</text>
+<circle cx="465" cy="455" r="8.5" fill="#0D1117" stroke="#E5488A" stroke-width="4"/>
+<text x="465" y="484" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Python</text>
+<circle cx="595" cy="455" r="8.5" fill="#0D1117" stroke="#E5488A" stroke-width="4"/>
+<text x="595" y="484" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">pandas</text>
+<circle cx="725" cy="455" r="8.5" fill="#0D1117" stroke="#E5488A" stroke-width="4"/>
+<text x="725" y="484" font-size="15" font-weight="600" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LangChain</text>
+<rect x="76.0" y="286" width="28" height="28" rx="14" fill="#0D1117" stroke="#F0F3F6" stroke-width="4"/>
+<text x="90" y="270" font-size="16" font-weight="700" fill="#F0F3F6" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Admission</text>
+<rect x="466.0" y="286" width="28" height="28" rx="14" fill="#0D1117" stroke="#F0F3F6" stroke-width="4"/>
+<text x="502" y="329" font-size="16" font-weight="700" fill="#F0F3F6" text-anchor="start" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">MariaDB</text>
+<rect x="585.0" y="286" width="30" height="28" rx="14" fill="#0D1117" stroke="#F0F3F6" stroke-width="4"/>
+<rect x="593.0" y="294" width="14" height="12" rx="6" fill="#F0F3F6"/>
+<rect x="609.0" y="248" width="92" height="28" rx="6" fill="#F0F3F6"/>
+<text x="655" y="268" font-size="16" font-weight="700" fill="#0D1117" text-anchor="middle">MOVE:ON</text>
+<text x="655" y="240" font-size="13" font-weight="600" fill="#9AA5B1" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">First Project</text>
+<rect x="844.0" y="286" width="52" height="28" rx="14" fill="#0D1117" stroke="#F0F3F6" stroke-width="4"/>
+<rect x="852.0" y="294" width="36" height="12" rx="6" fill="#F0F3F6"/>
+<rect x="821.0" y="248" width="98" height="28" rx="6" fill="#F0F3F6"/>
+<text x="870" y="268" font-size="16" font-weight="700" fill="#0D1117" text-anchor="middle">DeunDeun</text>
+<text x="870" y="240" font-size="13" font-weight="600" fill="#9AA5B1" text-anchor="middle" stroke="#151B23" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Team Project</text>
+<rect x="58" y="123" width="26" height="18" rx="9" fill="#0D1117" stroke="#9AA5B1" stroke-width="3"/>
+<text x="92" y="137" font-size="13" font-weight="400" fill="#9AA5B1" text-anchor="start">Transfer</text>
+<rect x="152" y="123" width="26" height="18" rx="9" fill="#0D1117" stroke="#9AA5B1" stroke-width="3"/><rect x="159" y="129" width="12" height="6" rx="3" fill="#9AA5B1"/>
+<text x="186" y="137" font-size="13" font-weight="400" fill="#9AA5B1" text-anchor="start">Project</text>
+<path d="M272,132 H298" stroke="#9AA5B1" stroke-width="8"/><path d="M272,132 H298" stroke="#151B23" stroke-width="4"/>
+<text x="306" y="137" font-size="13" font-weight="400" fill="#9AA5B1" text-anchor="start">Planned</text>
+<rect x="40" y="618" width="920" height="187" rx="10" fill="#11161D" stroke="#30363D"/>
+<text x="66" y="645" font-size="12" font-weight="400" fill="#93A0AE" text-anchor="start">Station</text>
+<text x="190" y="645" font-size="12" font-weight="400" fill="#93A0AE" text-anchor="start">Tech Stack</text>
+<text x="500" y="645" font-size="12" font-weight="400" fill="#93A0AE" text-anchor="start">Announcement</text>
+<text x="66" y="676" font-size="16" font-weight="700" fill="#FFC857" text-anchor="start">MOVE:ON</text>
+<text x="190" y="676" font-size="15" font-weight="400" fill="#E6EBF0" text-anchor="start">Spring Boot · MyBatis · MariaDB</text>
+<text x="500" y="676" font-size="15" font-weight="400" fill="#E6EBF0" text-anchor="start">Find public sports facilities in Seoul, all in one place</text>
+<text x="66" y="711" font-size="16" font-weight="700" fill="#FFC857" text-anchor="start">DeunDeun</text>
+<text x="190" y="711" font-size="15" font-weight="400" fill="#E6EBF0" text-anchor="start">Android · Spring Boot · MediaPipe</text>
+<text x="500" y="711" font-size="15" font-weight="400" fill="#E6EBF0" text-anchor="start">Disaster drills for people with developmental disabilities</text>
+<text x="66" y="746" font-size="16" font-weight="700" fill="#FFC857" text-anchor="start">SECRET</text>
+<text x="190" y="746" font-size="15" font-weight="400" fill="#E6EBF0" text-anchor="start">Private</text>
+<text x="500" y="746" font-size="15" font-weight="400" fill="#E6EBF0" text-anchor="start">Under construction. Details at the grand opening</text>
+<text x="66" y="781" font-size="16" font-weight="700" fill="#FFC857" text-anchor="start">Year 2</text>
+<text x="190" y="781" font-size="15" font-weight="400" fill="#E6EBF0" text-anchor="start">TBD</text>
+<text x="500" y="781" font-size="15" font-weight="400" fill="#E6EBF0" text-anchor="start">Still deciding where the next line goes</text>
+</svg>
